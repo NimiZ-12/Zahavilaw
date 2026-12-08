@@ -519,7 +519,7 @@ const en: Dictionary = {
         videos: [
           {
             id: "fCmfQrJlvxM",
-            title: "Real Estate - Urban Renewal (Pinui-Binui)",
+            title: "Real Estate - Urban Renewal",
             date: "December 2026",
             uploadDate: "2026-12-08T19:05:51+02:00",
             duration: "PT51S",
