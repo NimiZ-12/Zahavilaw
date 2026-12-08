@@ -18,7 +18,16 @@ export const urbanRenewalTenants: Article = {
   author: "ron-zahavi",
   published: "2026-11-06",
   lawCheckedAt: "2026-11-06",
-  updated: "2026-11-06",
+  updated: "2026-12-08",
+  // The firm's own YouTube video, shown as a click-to-play card under the
+  // answer box; also on the urban-renewal landing page and the
+  // publications page. 8.12 brief.
+  video: {
+    id: "fCmfQrJlvxM",
+    title: "מקרקעין - פינוי בינוי",
+    duration: "PT51S",
+    uploadDate: "2026-12-08T19:05:51+02:00"
+  },
   sections: [
     {
       q: "מהם השלבים המרכזיים בפרויקט פינוי בינוי, מההתארגנות ועד קבלת המפתח?",

@@ -287,6 +287,10 @@ export interface Dictionary {
          *  the schema publisher, so the firm is not credited as the author of
          *  a work it did not make. Omit for the firm's own videos. */
         credit?: string;
+        /** ISO 8601 upload date (from YouTube), for the VideoObject node. */
+        uploadDate?: string;
+        /** ISO 8601 duration, e.g. "PT53S", for the VideoObject node. */
+        duration?: string;
       }[];
       /** Court rulings shown as in-site PDF readers. `slug` maps to /rulings/{slug}.pdf.
        *  `summary` is a textual digest shown above the viewer - REQUIRED for

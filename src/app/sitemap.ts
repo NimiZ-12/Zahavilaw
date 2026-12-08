@@ -17,6 +17,8 @@ import { isHebrewOnlyPath } from "@/lib/hebrew-only";
  */
 const RELAUNCH = "2026-08-30";
 const PAGE_DATES: Record<string, string> = {
+  // 2026-12-08: the urban-renewal video and uploadDate/duration on every video (8.12 brief).
+  "/publications": "2026-12-08",
   // 2026-11-07: all-articles block on the six practice-area pages, and the
   // articles section on /publications (7.11 briefs).
   "/practice-areas/labor-law": "2026-11-07",
@@ -25,7 +27,6 @@ const PAGE_DATES: Record<string, string> = {
   "/practice-areas/wills-estates": "2026-11-07",
   "/practice-areas/family-law": "2026-11-07",
   "/practice-areas/litigation": "2026-11-07",
-  "/publications": "2026-11-07",
   // 2026-11-03: two new rulings added to the rulings group.
   "/publications/rulings/hedge-fund-arbitration": "2026-11-03",
   "/publications/rulings/shareholders-claim-dismissed": "2026-11-03",
