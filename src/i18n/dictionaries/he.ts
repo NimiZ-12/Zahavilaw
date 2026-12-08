@@ -556,7 +556,7 @@ const he: Dictionary = {
         videos: [
           {
             id: "fCmfQrJlvxM",
-            title: "מקרקעין - פינוי בינוי",
+            title: "מקרקעין - התחדשות עירונית",
             date: "דצמבר 2026",
             uploadDate: "2026-12-08T19:05:51+02:00",
             duration: "PT51S",

@@ -24,7 +24,7 @@ export const urbanRenewalTenants: Article = {
   // publications page. 8.12 brief.
   video: {
     id: "fCmfQrJlvxM",
-    title: "מקרקעין - פינוי בינוי",
+    title: "מקרקעין - התחדשות עירונית",
     duration: "PT51S",
     uploadDate: "2026-12-08T19:05:51+02:00"
   },
