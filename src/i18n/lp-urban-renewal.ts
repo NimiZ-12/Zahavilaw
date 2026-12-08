@@ -14,8 +14,17 @@ import type { LpPage } from "./lp-page";
 
 export const lpUrbanRenewal: LpPage = {
   area: "real-estate",
-  updated: "2026-11-06",
+  updated: "2026-12-08",
   lawCheckedAt: "2026-11-05",
+  // The firm's own YouTube video, shown as a click-to-play card at the top
+  // of the main column; also on the urban-renewal-tenants article and the
+  // publications page. 8.12 brief.
+  video: {
+    id: "fCmfQrJlvxM",
+    title: "מקרקעין - התחדשות עירונית",
+    duration: "PT51S",
+    uploadDate: "2026-12-08T19:05:51+02:00",
+  },
   meta: {
     title: "עורך דין פינוי בינוי: ייצוג בעלי הדירות מול היזם",
     description: "הבניין שלכם בדרך לפינוי בינוי? מה כולל ההסכם עם היזם, אילו ערבויות לדרוש, מה הרוב הנדרש ומה דינו של בעל דירה מסרב.",
