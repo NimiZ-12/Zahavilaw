@@ -20,8 +20,8 @@ const PAGE_DATES: Record<string, string> = {
   // 2026-12-17: the founders-agreement answer shown in the articles block changed
   // (17.12 strengthening brief; standing rule from the 7.11 brief, section 1.4).
   "/practice-areas/commercial": "2026-12-17",
-  // 2026-12-08: the urban-renewal video and uploadDate/duration on every video (8.12 brief).
-  "/publications": "2026-12-08",
+  // 2026-12-17: the property-transaction video added to the videos group (17.12 brief).
+  "/publications": "2026-12-17",
   // 2026-11-07: all-articles block on the six practice-area pages, and the
   // articles section on /publications (7.11 briefs).
   "/practice-areas/labor-law": "2026-11-07",

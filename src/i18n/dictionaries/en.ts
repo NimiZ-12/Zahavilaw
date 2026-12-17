@@ -518,6 +518,13 @@ const en: Dictionary = {
         // new video the client sends.
         videos: [
           {
+            id: "1Ll59B-W10g",
+            title: "Real Estate - Legal Support When Buying an Apartment",
+            date: "December 2026",
+            uploadDate: "2026-12-17T16:53:43+02:00",
+            duration: "PT45S",
+          },
+          {
             id: "fCmfQrJlvxM",
             title: "Real Estate - Urban Renewal",
             date: "December 2026",

@@ -18,7 +18,16 @@ export const beforeBuyingAnApartment: Article = {
   author: "ron-zahavi",
   published: "2026-11-06",
   lawCheckedAt: "2026-11-06",
-  updated: "2026-11-06",
+  updated: "2026-12-17",
+  // The firm's own YouTube video, shown as a click-to-play card under the
+  // answer box; also on the property-transaction landing page and the
+  // publications page. 17.12 brief.
+  video: {
+    id: "1Ll59B-W10g",
+    title: "מקרקעין - ליווי ברכישת דירה",
+    duration: "PT45S",
+    uploadDate: "2026-12-17T16:53:43+02:00"
+  },
   sections: [
     {
       q: "אילו בדיקות משפטיות כדאי לבצע לפני חתימה על חוזה לקניית דירה?",

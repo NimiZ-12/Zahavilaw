@@ -555,6 +555,13 @@ const he: Dictionary = {
         // new video the client sends.
         videos: [
           {
+            id: "1Ll59B-W10g",
+            title: "מקרקעין - ליווי ברכישת דירה",
+            date: "דצמבר 2026",
+            uploadDate: "2026-12-17T16:53:43+02:00",
+            duration: "PT45S",
+          },
+          {
             id: "fCmfQrJlvxM",
             title: "מקרקעין - התחדשות עירונית",
             date: "דצמבר 2026",
