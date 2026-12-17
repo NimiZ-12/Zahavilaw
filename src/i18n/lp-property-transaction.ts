@@ -13,7 +13,7 @@ import type { LpPage } from "./lp-page";
 
 export const lpPropertyTransaction: LpPage = {
   area: "real-estate",
-  updated: "2026-12-17",
+  updated: "2026-12-18",
   lawCheckedAt: "2026-11-01",
   // The firm's own YouTube video, shown as a click-to-play card at the top
   // of the main column; also on the before-buying-an-apartment article and

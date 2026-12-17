@@ -18,7 +18,7 @@ export const beforeBuyingAnApartment: Article = {
   author: "ron-zahavi",
   published: "2026-11-06",
   lawCheckedAt: "2026-11-06",
-  updated: "2026-12-17",
+  updated: "2026-12-18",
   // The firm's own YouTube video, shown as a click-to-play card under the
   // answer box; also on the property-transaction landing page and the
   // publications page. 17.12 brief.
